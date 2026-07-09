@@ -1,0 +1,76 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# mypy
+.mypy_cache/
+
+# Database files (generated at runtime)
+*.db
+
+# Log files
+*.log
+
+# Temporary invoice/report files
+facture_*.html
+facture_*.docx
+print_facture_*.html
+rapport_ventes_*.txt
+rapport_ventes_*.html
+rapport_mouvements_*.csv
+
+# Test invoice files
+test_facture_*.html
+test_print_browser.html
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# PyInstaller
+*.spec
+
+# Backup files
+*.backup
+
+# Word document (product data - user specific)
+Produits.docx
+
+# Debug/fix scripts (development artifacts)
+debug_*.py
+fix_word_*.py
+patch_*.py
+diagnostic_*.py
+solution_*.py
+new_word_function.py
+check_invoice_format.py
+corriger_base.py
+creer_facture_test.py
+populate_random_data.py
+
+# Test files (development only)
+test_*.py
+test_*.html
+maintest.py
+
+# Screenshots in logo folder (keep only the logo)
+logo/Capture*
+logo/FACTURE*
